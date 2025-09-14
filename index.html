@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page - Data Scientist</title>
+
+  <!-- Tailwind -->
+  <script src="tailwind.js"></script>
+
+  <!-- Font Awesome untuk ikon -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body class="font-[Inter] bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-orange-600">Ridho Dev</h1>
+      <ul class="flex gap-6">
+        <li><a href="#about" class="hover:text-orange-600">Tentang</a></li>
+        <li><a href="#services" class="hover:text-orange-600">Layanan</a></li>
+        <li><a href="#contact" class="hover:text-orange-600">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-orange-600 text-white text-center py-20">
+    <h2 class="text-4xl font-bold">Halo, Saya Ridho Alexander Pakpahan</h2>
+    <p class="mt-4 text-lg">Mahasiswa Informatika dengan minat pada Data Science</p>
+    <a href="#contact" class="mt-6 inline-block bg-white text-orange-600 font-semibold px-6 py-3 rounded-lg shadow hover:bg-gray-100">Hubungi Saya</a>
+  </section>
+
+<!-- Tentang Saya -->
+<section id="about" class="container mx-auto py-16 px-6">
+  <h3 class="text-3xl font-bold text-center mb-8 text-orange-600">Tentang Saya</h3>
+  <div class="flex flex-col md:flex-row items-start gap-10">
+    <img src="gambar/me.jpg" alt="Foto Ridho" class="w-48 h-48 rounded-full shadow-lg mx-auto md:mx-0">
+    
+    <div class="space-y-6">
+      <!-- Profil Singkat -->
+      <p class="text-lg leading-relaxed">
+        Saya <strong>Ridho Alexander Pakpahan</strong>, seorang calon <strong>Data Scientist</strong> dengan kemampuan analisis data, visualisasi, serta pemodelan machine learning. 
+        Saya memiliki ketertarikan besar pada bidang <em>Big Data</em> dan <em>Artificial Intelligence</em>. 
+        Tujuan saya adalah membantu bisnis dan organisasi dalam mengambil keputusan berbasis data yang lebih cerdas.
+      </p>
+
+      <!-- Kontak -->
+      <div>
+        <h4 class="text-xl font-semibold mb-2">Kontak</h4>
+        <ul class="space-y-1">
+          <li><i class="fa-solid fa-envelope text-orange-600 mr-2"></i> Email: <a href="mailto:alexanderpakpahan04@gmail.com" class="text-orange-600 hover:underline">alexanderpakpahan04@gmail.com</a></li>
+          <li><i class="fa-brands fa-whatsapp text-green-500 mr-2"></i> WhatsApp: <a href="https://wa.me/62813977688570" class="text-orange-600 hover:underline">+62 813-9776-88570</a></li>
+        </ul>
+      </div>
+
+      <!-- Riwayat Pendidikan -->
+      <div>
+        <h4 class="text-xl font-semibold mb-2">Riwayat Pendidikan</h4>
+        <ul class="list-disc list-inside space-y-1">
+          <li>Sarjana Informatika - Institut Teknologi Del (2023 - sekarang)</li>
+          <li>SMA Negeri 1 Tarutung - Jurusan IPA (2020 - 2023)</li>
+        </ul>
+      </div>
+
+      <!-- Pengalaman Kerja -->
+      <div>
+        <h4 class="text-xl font-semibold mb-2">Pengalaman Kerja</h4>
+        <ul class="list-disc list-inside space-y-1">
+          <li>Magang Data Analyst - PT Data Cerdas (2024)</li>
+          <li>Freelance Web Developer - (2022 - sekarang)</li>
+        </ul>
+      </div>
+
+      <!-- Keahlian -->
+      <div>
+        <h4 class="text-xl font-semibold mb-2">Keahlian</h4>
+        <div class="flex flex-wrap gap-3">
+          <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">Python</span>
+          <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">Machine Learning</span>
+          <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">Data Visualization</span>
+          <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">SQL</span>
+          <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">Web Development</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Layanan -->
+  <section id="services" class="bg-gray-100 py-16 px-6">
+    <h3 class="text-3xl font-bold text-center mb-8 text-orange-600">Layanan Saya</h3>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white rounded-lg shadow p-6 text-center">
+        <i class="fa-solid fa-database text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-semibold text-xl mb-2">Analisis Data</h4>
+        <p>Mengolah dan menganalisis data untuk menghasilkan insight yang bermanfaat.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow p-6 text-center">
+        <i class="fa-solid fa-chart-line text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-semibold text-xl mb-2">Visualisasi Data</h4>
+        <p>Membuat visualisasi interaktif untuk menyampaikan informasi secara efektif.</p>
+      </div>
+      <div class="bg-white rounded-lg shadow p-6 text-center">
+        <i class="fa-solid fa-robot text-4xl text-orange-600 mb-4"></i>
+        <h4 class="font-semibold text-xl mb-2">Machine Learning</h4>
+        <p>Membangun model prediktif untuk mendukung pengambilan keputusan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="contact" class="container mx-auto py-16 px-6">
+    <h3 class="text-3xl font-bold text-center mb-8 text-orange-600">Kontak</h3>
+    <div class="max-w-xl mx-auto bg-white shadow-lg rounded-lg p-8">
+      <form class="flex flex-col gap-4">
+        <input type="text" placeholder="Nama" class="p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500">
+        <input type="email" placeholder="Email" class="p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500">
+        <textarea placeholder="Pesan" rows="5" class="p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"></textarea>
+        <button class="bg-orange-600 text-white font-semibold py-3 rounded-lg hover:bg-orange-700">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-200 text-center py-6">
+    <p>&copy; 2025 Ridho Alexander Pakpahan. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
